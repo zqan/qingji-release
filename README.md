@@ -6,7 +6,7 @@ Windows 上的轻量 Markdown 记事本。纯 Rust 全自绘：不用 WebView2�
 
 | 文件 | 大小 | SHA256 |
 | --- | --- | --- |
-| [`Qingji-1.0.4-setup.exe`](https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe) | 5,457,800 字节 | `14c21b565aed0d5e212124ef41ab1fff621a6e8f91076c415c70851ceb6033f0` |
+| [`Qingji-1.0.4-setup.exe`](https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe) | 5,457,768 字节 | `1456337febde4aa9d860f18cc341e4118038c27d282d1787bd0f373373f6287e` |
 
 - 原始直链：<https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe>
 - 代理直链：<https://ghproxy.io/https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe>
@@ -22,7 +22,7 @@ Get-FileHash "$env:USERPROFILE\Downloads\Qingji-1.0.4-setup.exe" -Algorithm SHA2
 ## 自动更新清单
 
 - [update-qingji-win.json（ghproxy 代理）](https://ghproxy.io/https://raw.githubusercontent.com/zqan/xiaogongju/main/update-qingji-win.json) · [GitHub 原始直链](https://raw.githubusercontent.com/zqan/xiaogongju/main/update-qingji-win.json)
-- 轻记客户端读取 GitHub Pages 升级站 `zqan/xiaogongju` 的 `update-qingji-win.json` 获取最新版本、安装包地址、大小与 SHA256；下载优先走 ghproxy.io 代理直链、失败回退 GitHub 原始直链。
+- 轻记客户端读取 GitHub Pages 升级站 `zqan/xiaogongju` 的 `update-qingji-win.json` 获取最新版本、安装包地址、大小与 SHA256；清单读取按 GitHub Pages → ghproxy.io 代理 raw → GitHub raw 直连 三级回退；下载优先走 ghproxy.io 代理直链、失败回退 GitHub 原始直链。
 
 ## 系统要求
 
@@ -66,7 +66,7 @@ Get-FileHash "$env:USERPROFILE\Downloads\Qingji-1.0.4-setup.exe" -Algorithm SHA2
 
 ## 更新记录
 
-**1.0.4**（2026-12-31）— 新增自动更新（GitHub Pages 清单 `update-qingji-win.json`，ghproxy 代理下载 + SHA-256 校验）；编辑器内部右键菜单对标主流编辑器；代码高亮与按颜色显示完善（源码文件自动进入代码模式、编辑态颜色文字与行内代码上色、代码块编辑保留高亮、HTML 导出代码带语法配色）。
+**1.0.4**（2026-12-31）— 新增自动更新（GitHub Pages 清单 `update-qingji-win.json`，ghproxy 代理下载 + SHA-256 校验）；编辑器内部右键菜单对标主流编辑器；代码高亮与按颜色显示完善（源码文件自动进入代码模式、编辑态颜色文字与行内代码上色、代码块编辑保留高亮、HTML 导出代码带语法配色；升级清单增加 ghproxy 代理 raw 兜底，GitHub Pages 不可达时仍可检查更新）。
 
 **1.0.3**（2026-12-30）— 界面按 macOS 浅色风格重做；补齐 1.0.2 之后的 13 批编辑器增强：查找替换支持大小写/整词/正则、括号配对跳转与高亮、编辑内逐步撤销重做、右键菜单撤销/重做、多行移动与复制、选区整行操作、缩进风格自动识别、智能回车与自动缩进等；新增 GitHub 发布渠道。
 
