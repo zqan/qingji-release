@@ -19,6 +19,11 @@ Windows 上的轻量 Markdown 记事本。纯 Rust 全自绘：不用 WebView2�
 Get-FileHash "$env:USERPROFILE\Downloads\Qingji-1.0.3-setup.exe" -Algorithm SHA256
 ```
 
+## 自动更新清单
+
+- [update-win.json（ghproxy 代理）](https://ghproxy.io/https://raw.githubusercontent.com/zqan/qingji-release/main/update-win.json) · [GitHub 原始直链](https://raw.githubusercontent.com/zqan/qingji-release/main/update-win.json)
+- 轻记客户端读取该清单获取最新版本、安装包地址、大小与 SHA256；下载走 ghproxy.io 代理直链。
+
 ## 系统要求
 
 - Windows 10 x64 及以上（Win7/8 不支持，缺 `api-ms-win-core-synch-l1-2-0.dll`）
