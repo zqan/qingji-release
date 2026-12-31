@@ -1,0 +1,7 @@
+{
+  "version": "1.0.3",
+  "url": "https://ghproxy.io/https://github.com/zqan/qingji-release/releases/download/v1.0.3/Qingji-1.0.3-setup.exe",
+  "sha256": "4e66b7d6e9f4459986a2a4e552ff3bf84163a3e9632fc54a6350ec6e8e59982e",
+  "size": 5431944,
+  "notes": "自动更新：版本对比清单迁到 GitHub 成品仓，ghproxy.io 代理下载安装包并校验 SHA-256。"
+}
